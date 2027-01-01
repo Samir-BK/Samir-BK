@@ -1,24 +1,69 @@
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=samir-bk"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-device?username=samir-bk&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/pet-device?username=samir-bk&mode=dark&v=2026-11-11" width="100%" alt="Samir B K's code pet" />
-</picture></a>
-
-<sub>My pet grows with my real contributions: a 13-week streak fills its meter, a full year of weeks makes it glow, and two quiet weeks put it to sleep until my next commit.</sub>
-
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-about?username=samir-bk&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/pet-about?username=samir-bk&mode=dark&v=2026-11-11" width="100%" alt="About Samir B K: Full-Stack Software Engineer | AI/ML Engineering Student | An Absolute Learner" />
-</picture>
-
-<a href="https://github.com/Samir-BK/Personal-Trainer"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=samir-bk&i=0&r=Personal-Trainer&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=samir-bk&i=0&r=Personal-Trainer&mode=dark&v=2026-11-11" width="49%" alt="Personal-Trainer: A full-stack web application for personal trainers to browse customer and training data, manage their own customer assignments, and create and track fitness goals." /></picture></a> <a href="https://github.com/Samir-BK/CreatorScout"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=samir-bk&i=1&r=CreatorScout&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=samir-bk&i=1&r=CreatorScout&mode=dark&v=2026-11-11" width="49%" alt="CreatorScout: Finds and scores regional gaming micro-influencers across YouTube, TikTok and Instagram. Multilingual search + LLM fit scoring + CSV export for outreach. Built for Prenew's European expansion." /></picture></a>
-<a href="https://github.com/Samir-BK/Flappy-Bird-DQN"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=samir-bk&i=2&r=Flappy-Bird-DQN&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=samir-bk&i=2&r=Flappy-Bird-DQN&mode=dark&v=2026-11-11" width="49%" alt="Flappy-Bird-DQN: DQN agent that learns Flappy Bird from scratch, replay buffer, target network, and Bellman update built manually to understand RL from first principles." /></picture></a> <a href="https://github.com/Samir-BK/CNN-Image-Classification"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=samir-bk&i=3&r=CNN-Image-Classification&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=samir-bk&i=3&r=CNN-Image-Classification&mode=dark&v=2026-11-11" width="49%" alt="CNN-Image-Classification: Project for CNN image classification" /></picture></a>
-
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-stack?username=samir-bk&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/pet-stack?username=samir-bk&mode=dark&v=2026-11-11" width="100%" alt="Languages: Jupyter Notebook, TypeScript, Java, Python, CSS, JavaScript" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-log?username=samir-bk&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/pet-log?username=samir-bk&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
-</picture>
+# Samir B K
+ 
+Third-year Business IT student in Helsinki, majoring in Software Development at Haaga-Helia. I build full-stack and AI applications, mostly with Java, Spring Boot, Python and React.
+ 
+**Open to software and AI trainee roles and internships in Finland and Europe.** I plan to graduate in December 2027.
+ 
+[Portfolio](https://samirbk.dev) · [LinkedIn](https://www.linkedin.com/in/samirbk/) · [Email](mailto:bksamm88@gmail.com)
+ 
+## Selected projects
+ 
+### [SecurePay](https://github.com/Samir-BK/SecurePay)
+ 
+A payment platform with simulated money. A fraud model scores each transfer, and risky ones wait for a person to approve them.
+ 
+- Keeps balances correct when several transfers hit the same account at once
+- Connects the Java API and the Python fraud service through Kafka, with retries and no duplicate payments
+- Runs tests and security scans on GitHub Actions, and is deployed with Docker on CSC Rahti
+ 
+`Java` `Spring Boot` `React` `PostgreSQL` `Kafka` `Python` · [Live demo](https://securepay.samirbk.dev) · [Demo login](https://github.com/Samir-BK/SecurePay#live-demo)
+ 
+### [Predictive Maintenance AI Assistant](https://github.com/MLnAISWDevelopment-SOF019AS3AE-3001/Predictive-Maintenance-AI-Assistant)
+ 
+A chat assistant that predicts machine failures and recommends maintenance. Course project in a team of three, graded 5/5.
+ 
+- **My part:** trained the model, built the prediction API, and added the agent's maintenance-priority tool, conversation history and tests
+ 
+`Python` `FastAPI` `scikit-learn` `MCP` `MLflow` `Docker`
+ 
+### [CutOff Rehearse](https://github.com/Team-NSI/Cutoff)
+ 
+Shows which areas could lose power and road access in a storm. Built by a team at the CASSINI Hackathon 2026.
+ 
+- **My part:** the data and backend, including road-network analysis and the FastAPI endpoints
+ 
+`Python` `FastAPI` `NetworkX` `GeoPandas` · [Live demo](https://cutoff-rehearse.vercel.app/)
+ 
+### [RecruitiFi](https://github.com/Momo-Junction/RecruitiFi)
+ 
+Matches candidates to jobs based on evidence of their skills. Built by a team at Junction 2026 for a City of Espoo challenge.
+ 
+- **My part:** mainly the AI matching, using a self-hosted model so candidate data isn't sent to an external AI API
+ 
+`Python` `FastAPI` `React` `Hugging Face` `ONNX` · [Live demo](https://recruitifi-recruitifi-demo.2.rahtiapp.fi/)
+ 
+### [Personal Trainer](https://github.com/Samir-BK/Personal-Trainer)
+ 
+A web app where trainers manage customers, training sessions and fitness goals, with secure login and access control.
+ 
+`Java` `Spring Boot` `React` `TypeScript` `PostgreSQL` · [Live demo](https://personal-trainer-five-delta.vercel.app/)
+ 
+## Experience
+ 
+- **AI/ML Engineering Intern, FlyRank AI** (Jul–Sep 2026): trained and compared models on search-ranking data, and checked the data for leakage
+- **Data Team Intern, FINE Ecosystem** (Jan–Jun 2026): used SQL and Excel to prepare datasets, reports and dashboards
+ 
+## Skills
+ 
+| Area | Tools |
+| --- | --- |
+| Languages | Java, Python, TypeScript, JavaScript, SQL |
+| Backend | Spring Boot, FastAPI, REST APIs, Kafka, PostgreSQL |
+| Frontend | React, Material UI |
+| AI and ML | scikit-learn, pandas, MLflow, MCP, LLM APIs |
+| Testing and delivery | JUnit, pytest, Docker, GitHub Actions, OpenShift |
+ 
+## How I work with AI tools
+ 
+I use Claude Code, Codex and Cursor for development. I make the design decisions myself, and I review and test the output before relying on it.
+ 
