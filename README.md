@@ -1,5 +1,3 @@
-# Samir B K
- 
 Third-year Business IT student in Helsinki, majoring in Software Development at Haaga-Helia. I build full-stack and AI applications, mostly with Java, Spring Boot, Python and React.
  
 **Open to software and AI/ML trainee roles and internships in Finland and Europe.** I plan to graduate in December 2027.
